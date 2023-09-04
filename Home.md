@@ -1,1 +1,2 @@
-Welcome to the Deejs2 wiki!
+Welcome!
+[welcome](https://static.vecteezy.com/system/resources/thumbnails/011/976/274/small/stick-figures-welcome-free-vector.jpg)!
